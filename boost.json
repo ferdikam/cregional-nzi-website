@@ -1,0 +1,15 @@
+{
+    "agents": [
+        "claude_code",
+        "gemini",
+        "opencode",
+        "phpstorm"
+    ],
+    "editors": [
+        "claude_code",
+        "gemini",
+        "phpstorm",
+        "vscode"
+    ],
+    "guidelines": []
+}
