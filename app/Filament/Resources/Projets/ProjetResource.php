@@ -22,7 +22,16 @@ class ProjetResource extends Resource
 {
     protected static ?string $model = Projet::class;
 
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedRectangleStack;
+    protected static string|BackedEnum|null $navigationIcon =  'heroicon-o-briefcase';
+    protected static string|null|\UnitEnum $navigationGroup = 'Projets & Réalisations';
+
+    protected static ?string $navigationLabel = 'Projets';
+
+    protected static ?string $modelLabel = 'Projet';
+
+    protected static ?string $pluralModelLabel = 'Projets';
+
+    protected static ?int $navigationSort = 1;
 
     public static function form(Schema $schema): Schema
     {
