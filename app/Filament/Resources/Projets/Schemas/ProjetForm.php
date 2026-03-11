@@ -179,6 +179,6 @@ class ProjetForm
                             ->collapsible(),
                     ])
                     ->columnSpan(['lg' => 1]),
-            ]);
+            ])->columns(3);
     }
 }
